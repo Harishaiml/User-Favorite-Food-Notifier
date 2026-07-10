@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Virtual Environments
+.venv/
+venv/
+
+# Credentials
+credentials.json
+token.json
+
+# IDE / Editor
+.idea/
+.vscode/
+
+# macOS
+.DS_Store

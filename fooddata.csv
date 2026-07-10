@@ -1,0 +1,18 @@
+FoodItem,Category,New
+Mutton fry,veg rice,"TRUE
+"
+sambar with rice,Veg,TRUE
+Butter Chicken,Chicken,TRUE
+Veg Biryani,Mutton,FALSE
+Mutton Biriyani,Mutton,FALSE
+Mushrooms,Veg,FALSE
+Fried chicken,Chicken,FALSE
+Mutton Curry,Mutton,FALSE
+mutton with rice,Mutton,TRUE
+Chapati,Veg,True
+Poori,Veg,True
+Chicken kathi roll,Chicken,True
+Mutton chukka,Mutton,True
+Rasam,Veg,True
+Dosa,Veg,True
+pongal,Veg,True
